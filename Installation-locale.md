@@ -52,7 +52,7 @@ ALLOWED_ORIGINS=http://localhost:3000     # l'origine depuis laquelle vous ouvre
 FRONTEND_URL=http://localhost:3000        # base des liens envoyés par email
 ```
 
-`ALLOWED_ORIGINS` doit contenir l'origine réellement utilisée dans le navigateur. Si vous ouvrez le site sur `http://localhost:3000` alors que la variable ne contient que `http://localhost:8080` (valeur de l'exemple), les requêtes d'écriture et le rafraîchissement de session répondent 403 « Origine non autorisée ».
+`ALLOWED_ORIGINS` doit contenir l'origine réellement utilisée dans le navigateur : `http://localhost:3000` en local (c'est la valeur de `backend/.env.example`). Avec une autre origine, les requêtes d'écriture et le rafraîchissement de session répondent 403 « Origine non autorisée ».
 
 Les autres variables (email, hCaptcha, Redis, Sentry, jeton de métriques) sont facultatives en développement : sans identifiants d'email, le mailer passe en mode muet ; sans secret hCaptcha, la vérification est sautée. Elles sont **obligatoires en production** (voir [[Déploiement et release|Deploiement-et-release]]).
 

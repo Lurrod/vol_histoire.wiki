@@ -40,7 +40,7 @@ IT_DATABASE_URL=postgres://vol_user:motdepasse@localhost:5432/vol_histoire_it np
 ```
 
 - **Garde-fou** : si le nom de la base ne se termine pas par `_it`, la suite refuse de démarrer. Elle ne peut donc pas viser par erreur la base de développement.
-- Chaque fichier de test recrée son propre schéma (`it_<suite>`) et y charge `db.sql`, un jeu de 13 fiches, `zz_backfill_relations.sql`, la frise et des comptes de test. Rien n'est conservé d'une exécution à l'autre, aucune préparation manuelle n'est nécessaire.
+- Chaque fichier de test recrée son propre schéma (`it_<suite>`) et y charge `db.sql`, un jeu de 13 fiches, la frise, `zz_backfill_relations.sql` (après la frise, qui repart d'une table vide) et des comptes de test. Rien n'est conservé d'une exécution à l'autre, aucune préparation manuelle n'est nécessaire.
 
 ## Frontend
 
